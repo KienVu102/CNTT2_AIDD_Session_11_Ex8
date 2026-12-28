@@ -1,0 +1,13 @@
+﻿0ee9690 feat: complete task 1 and task 2 for reschedule (breakpoint)
+6e8476b Initial commit: baseline ex08/app
+commit 0ee9690e3a9cd2e1a0e8fdf7b5e4eb174bf45024
+Author: KienVu102 <vudinhkien1002@gmail.com>
+Date:   Mon Dec 28 22:58:22 2026 +0700
+
+    feat: complete task 1 and task 2 for reschedule (breakpoint)
+
+ server/index.js          | 45 ++++++++++++++++++-----------
+ src/date.js              | 25 ++++++++++++++++
+ tests/date.test.js       | 42 +++++++++++++++++++++++++++
+ tests/reschedule.test.js | 75 ++++++++++++++++++++++++++++++++++++++++++++++++
+ 4 files changed, 170 insertions(+), 17 deletions(-)

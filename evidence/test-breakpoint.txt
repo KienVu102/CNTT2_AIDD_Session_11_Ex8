@@ -1,0 +1,33 @@
+﻿
+> test
+> node --test
+
+✔ đặt được một lịch hợp lệ (201.0056ms)
+✔ giờ kết thúc không sau giờ bắt đầu thì bị từ chối (3.7411ms)
+✔ đặt chồng giờ cùng phòng bị từ chối (11.3518ms)
+✔ hai lịch liền kề đều được nhận (15.0037ms)
+✔ chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì (14.1979ms)
+✔ đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày (7.4207ms)
+✔ hủy lịch chỉ đổi trạng thái, không xóa dòng (14.8364ms)
+✔ hủy lịch không tồn tại trả 404 (2.3716ms)
+✔ hủy lịch đã qua bị từ chối, lịch vẫn "Đã đặt" (9.6389ms)
+✔ isBookingNotStarted: ngày tương lai trả true (0.7445ms)
+✔ isBookingNotStarted: ngày quá khứ trả false (0.1763ms)
+✔ isBookingNotStarted: cùng ngày nhưng giờ bắt đầu sau giờ hiện tại trả true (0.1022ms)
+✔ isBookingNotStarted: cùng ngày và đúng giờ hoặc đã qua giờ bắt đầu trả false (0.0924ms)
+✔ isValidTimeRange: giờ hợp lệ và kết thúc sau bắt đầu trả true (0.2314ms)
+✔ isValidTimeRange: giờ kết thúc bằng hoặc trước giờ bắt đầu trả false (0.1243ms)
+✔ isValidTimeRange: sai định dạng HH:MM trả false (0.1207ms)
+✔ đổi giờ lịch không tồn tại trả 404 (196.8988ms)
+✔ đổi giờ với giờ sai định dạng hoặc giờ kết thúc không sau giờ bắt đầu trả 400 (16.8509ms)
+✔ đổi giờ lịch đã hủy trả 409 và dữ liệu không đổi (23.2907ms)
+✔ đổi giờ lịch đã bắt đầu trả 409 và dữ liệu không đổi (13.1659ms)
+✔ đổi giờ lịch hợp lệ ở task 2 tạm trả 501 (8.6419ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 21
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 412.2188

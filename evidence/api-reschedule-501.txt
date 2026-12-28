@@ -1,0 +1,1 @@
+﻿PATCH /api/bookings/4/reschedule -> Status: 501 Body: {"error":"Chức năng đổi giờ chưa hoàn thành"}
